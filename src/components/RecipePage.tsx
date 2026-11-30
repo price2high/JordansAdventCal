@@ -100,6 +100,10 @@ export function RecipePage({
 
   const unlocked: UnlockedDoorView = door;
   const activeVariation = unlocked.dietaryVariations[variationKey];
+  // Hero slot follows the active dietary variation when a per-variation
+  // photo exists, falling back to the door's hero photo.
+  const activeHeroPhoto =
+    unlocked.photos.byVariation?.[variationKey] ?? unlocked.photos.hero;
 
   const unlockedList = allDoors.filter(
     (d): d is UnlockedDoorView => d.kind === 'unlocked'
@@ -214,9 +218,9 @@ export function RecipePage({
           aria-label="Recipe photography"
         >
           <div className="photo-slot">
-            {unlocked.photos.hero ? (
+            {activeHeroPhoto ? (
               <img
-                src={unlocked.photos.hero}
+                src={activeHeroPhoto}
                 alt={unlocked.photoAltText.hero}
                 className="photo-slot__img"
               />

@@ -49,6 +49,7 @@ export interface RawDoorRecord {
   photos: {
     hero: string | null;
     close: string | null;
+    byVariation?: Partial<Record<DietaryVariationKey, string | null>>;
   };
   ingredients: IngredientGroup[];
   instructions: string[];

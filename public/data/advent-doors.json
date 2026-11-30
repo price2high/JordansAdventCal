@@ -23,8 +23,14 @@
     "close": "Close-up 4:5 editorial detail of Sparkling Candied Cranberries showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-01-original.jpg",
+    "close": "/images/day-01-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-01-original.jpg",
+     "sculpt": "/images/day-01-sculpt.jpg",
+     "nourish": "/images/day-01-nourish.jpg",
+     "pure": "/images/day-01-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -169,8 +175,14 @@
     "close": "Close-up 4:5 editorial detail of Warm Baked Stuffed Apples showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-02-original.jpg",
+    "close": "/images/day-02-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-02-original.jpg",
+     "sculpt": "/images/day-02-sculpt.jpg",
+     "nourish": "/images/day-02-nourish.jpg",
+     "pure": "/images/day-02-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -343,8 +355,14 @@
     "close": "Close-up 4:5 editorial detail of Sourdough Cinnamon Star Bread showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-03-original.jpg",
+    "close": "/images/day-03-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-03-original.jpg",
+     "sculpt": "/images/day-03-sculpt.jpg",
+     "nourish": "/images/day-03-nourish.jpg",
+     "pure": "/images/day-03-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -540,8 +558,14 @@
     "close": "Close-up 4:5 editorial detail of Cinnamon Roll Focaccia showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-04-original.jpg",
+    "close": "/images/day-04-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-04-original.jpg",
+     "sculpt": "/images/day-04-sculpt.jpg",
+     "nourish": "/images/day-04-nourish.jpg",
+     "pure": "/images/day-04-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -762,8 +786,14 @@
     "close": "Close-up 4:5 editorial detail of Soft-Baked Holiday Gingerbread Cookies (or Sugar Cookies) showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-05-original.jpg",
+    "close": "/images/day-05-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-05-original.jpg",
+     "sculpt": "/images/day-05-sculpt.jpg",
+     "nourish": "/images/day-05-nourish.jpg",
+     "pure": "/images/day-05-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -997,8 +1027,14 @@
     "close": "Close-up 4:5 editorial detail of Cinnamon Apple Chai Scones showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-06-original.jpg",
+    "close": "/images/day-06-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-06-original.jpg",
+     "sculpt": "/images/day-06-sculpt.jpg",
+     "nourish": "/images/day-06-nourish.jpg",
+     "pure": "/images/day-06-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -1191,8 +1227,14 @@
     "close": "Close-up 4:5 editorial detail of Apple Pie Stuffed Cookies showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-07-original.jpg",
+    "close": "/images/day-07-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-07-original.jpg",
+     "sculpt": "/images/day-07-sculpt.jpg",
+     "nourish": "/images/day-07-nourish.jpg",
+     "pure": "/images/day-07-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -1395,8 +1437,14 @@
     "close": "Close-up 4:5 editorial detail of Peach Cobbler Cookies showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-08-original.jpg",
+    "close": "/images/day-08-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-08-original.jpg",
+     "sculpt": "/images/day-08-sculpt.jpg",
+     "nourish": "/images/day-08-nourish.jpg",
+     "pure": "/images/day-08-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -1631,8 +1679,14 @@
     "close": "Close-up 4:5 editorial detail of Stuffed Churro Cheesecake Cookies showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-09-original.jpg",
+    "close": "/images/day-09-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-09-original.jpg",
+     "sculpt": "/images/day-09-sculpt.jpg",
+     "nourish": "/images/day-09-nourish.jpg",
+     "pure": "/images/day-09-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -1868,8 +1922,14 @@
     "close": "Close-up 4:5 editorial detail of Butter Pecan Cornbread with Whipped Pecan Praline Butter showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-10-original.jpg",
+    "close": "/images/day-10-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-10-original.jpg",
+     "sculpt": "/images/day-10-sculpt.jpg",
+     "nourish": "/images/day-10-nourish.jpg",
+     "pure": "/images/day-10-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -2080,8 +2140,14 @@
     "close": "Close-up 4:5 editorial detail of Heirloom Holiday Apple Pie showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-11-original.jpg",
+    "close": "/images/day-11-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-11-original.jpg",
+     "sculpt": "/images/day-11-sculpt.jpg",
+     "nourish": "/images/day-11-nourish.jpg",
+     "pure": "/images/day-11-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -2265,8 +2331,14 @@
     "close": "Close-up 4:5 editorial detail of Velvety Holiday Pumpkin Pie showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-12-original.jpg",
+    "close": "/images/day-12-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-12-original.jpg",
+     "sculpt": "/images/day-12-sculpt.jpg",
+     "nourish": "/images/day-12-nourish.jpg",
+     "pure": "/images/day-12-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -2446,8 +2518,14 @@
     "close": "Close-up 4:5 editorial detail of Soulful Sweet Potato Pie showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-13-original.jpg",
+    "close": "/images/day-13-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-13-original.jpg",
+     "sculpt": "/images/day-13-sculpt.jpg",
+     "nourish": "/images/day-13-nourish.jpg",
+     "pure": "/images/day-13-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -2644,8 +2722,14 @@
     "close": "Close-up 4:5 editorial detail of Mini-Pumpkin Crème Brûlée showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-14-original.jpg",
+    "close": "/images/day-14-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-14-original.jpg",
+     "sculpt": "/images/day-14-sculpt.jpg",
+     "nourish": "/images/day-14-nourish.jpg",
+     "pure": "/images/day-14-pure.jpg"
+    }
    },
    "ingredients": [
     {
