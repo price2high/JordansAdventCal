@@ -49,7 +49,7 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const [tartan, setTartan] = useState<TartanColorway>('hunter');
+  const [tartan] = useState<TartanColorway>('hunter');
   const [route, setRoute] = useState(parseRouteFromHash);
   const [liveNowMs, setLiveNowMs] = useState<number>(() => Date.now());
   const [previewDate, setPreviewDate] = useState<string | null>(
@@ -175,8 +175,6 @@ export default function App() {
   return (
     <div className="app-shell">
       <Header
-        tartan={tartan}
-        onChangeTartan={setTartan}
         onGoHome={navigateHome}
         isRecipeView={route.page === 'door'}
       />

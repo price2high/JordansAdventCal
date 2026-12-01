@@ -1,15 +1,11 @@
-import { SITE_CONFIG, type TartanColorway } from '../config/siteConfig';
+import { SITE_CONFIG } from '../config/siteConfig';
 
 interface HeaderProps {
-  tartan: TartanColorway;
-  onChangeTartan: (colorway: TartanColorway) => void;
   onGoHome: () => void;
   isRecipeView: boolean;
 }
 
 export function Header({
-  tartan,
-  onChangeTartan,
   onGoHome,
   isRecipeView,
 }: HeaderProps) {
@@ -40,30 +36,6 @@ export function Header({
               </a>
             </nav>
           )}
-
-          <div
-            className="tartan-switcher"
-            role="group"
-            aria-label="Preview tartan colorway"
-          >
-            <span className="tartan-switcher__label">Tartan</span>
-            {SITE_CONFIG.tartanColorways.map((cw) => {
-              const active = tartan === cw.id;
-              return (
-                <button
-                  key={cw.id}
-                  type="button"
-                  onClick={() => onChangeTartan(cw.id)}
-                  className={`tartan-switcher__btn tartan-${cw.id} ${
-                    active ? 'tartan-switcher__btn--active' : ''
-                  }`}
-                  aria-label={`${cw.label} tartan (${cw.note})`}
-                  aria-pressed={active}
-                  title={`${cw.label} — ${cw.note}`}
-                />
-              );
-            })}
-          </div>
         </div>
       </div>
     </header>
