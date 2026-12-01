@@ -2912,8 +2912,14 @@
     "close": "Close-up 4:5 editorial detail of Classic Vanilla Bean Ice Cream showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-15-original.jpg",
+    "close": "/images/day-15-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-15-original.jpg",
+     "sculpt": "/images/day-15-sculpt.jpg",
+     "nourish": "/images/day-15-nourish.jpg",
+     "pure": "/images/day-15-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -3055,8 +3061,14 @@
     "close": "Close-up 4:5 editorial detail of Southern Holiday Peach Cobbler showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-16-original.jpg",
+    "close": "/images/day-16-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-16-original.jpg",
+     "sculpt": "/images/day-16-sculpt.jpg",
+     "nourish": "/images/day-16-nourish.jpg",
+     "pure": "/images/day-16-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -3253,8 +3265,14 @@
     "close": "Close-up 4:5 editorial detail of Christmas Morning Sticky Toffee Cake showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-17-original.jpg",
+    "close": "/images/day-17-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-17-original.jpg",
+     "sculpt": "/images/day-17-sculpt.jpg",
+     "nourish": "/images/day-17-nourish.jpg",
+     "pure": "/images/day-17-pure.jpg"
+    }
    },
    "ingredients": [
     {
