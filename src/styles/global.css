@@ -1564,6 +1564,24 @@ input {
   align-items: start;
 }
 
+.drink-pairing__inner--with-photo {
+  grid-template-columns: 0.75fr 1fr 1.25fr;
+}
+
+.drink-pairing__photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--brass);
+}
+
+.drink-pairing__photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .drink-pairing__title {
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 3.2vw, 2.35rem);

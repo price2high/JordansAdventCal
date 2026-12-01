@@ -50,6 +50,7 @@ export interface RawDoorRecord {
     hero: string | null;
     close: string | null;
     byVariation?: Partial<Record<DietaryVariationKey, string | null>>;
+    drink?: string | null;
   };
   ingredients: IngredientGroup[];
   instructions: string[];

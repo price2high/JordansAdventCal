@@ -371,7 +371,20 @@ export function RecipePage({
           className="drink-pairing"
           aria-labelledby="drink-pairing-heading"
         >
-          <div className="drink-pairing__inner">
+          <div
+            className={`drink-pairing__inner ${
+              unlocked.photos.drink ? 'drink-pairing__inner--with-photo' : ''
+            }`}
+          >
+            {unlocked.photos.drink && (
+              <div className="drink-pairing__photo">
+                <img
+                  src={unlocked.photos.drink}
+                  alt={`${unlocked.healingDrink.name} — the paired healing drink`}
+                  className="drink-pairing__photo-img"
+                />
+              </div>
+            )}
             <div>
               <span className="eyebrow">Paired Healing Drink</span>
               <h2 id="drink-pairing-heading" className="drink-pairing__title">

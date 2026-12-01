@@ -30,7 +30,8 @@
      "sculpt": "/images/day-01-sculpt.jpg",
      "nourish": "/images/day-01-nourish.jpg",
      "pure": "/images/day-01-pure.jpg"
-    }
+    },
+    "drink": "/images/day-01-drink.jpg"
    },
    "ingredients": [
     {
@@ -182,7 +183,8 @@
      "sculpt": "/images/day-02-sculpt.jpg",
      "nourish": "/images/day-02-nourish.jpg",
      "pure": "/images/day-02-pure.jpg"
-    }
+    },
+    "drink": "/images/day-02-drink.jpg"
    },
    "ingredients": [
     {
@@ -362,7 +364,8 @@
      "sculpt": "/images/day-03-sculpt.jpg",
      "nourish": "/images/day-03-nourish.jpg",
      "pure": "/images/day-03-pure.jpg"
-    }
+    },
+    "drink": "/images/day-03-drink.jpg"
    },
    "ingredients": [
     {
@@ -565,7 +568,8 @@
      "sculpt": "/images/day-04-sculpt.jpg",
      "nourish": "/images/day-04-nourish.jpg",
      "pure": "/images/day-04-pure.jpg"
-    }
+    },
+    "drink": "/images/day-04-drink.jpg"
    },
    "ingredients": [
     {
@@ -793,7 +797,8 @@
      "sculpt": "/images/day-05-sculpt.jpg",
      "nourish": "/images/day-05-nourish.jpg",
      "pure": "/images/day-05-pure.jpg"
-    }
+    },
+    "drink": "/images/day-05-drink.jpg"
    },
    "ingredients": [
     {
@@ -1034,7 +1039,8 @@
      "sculpt": "/images/day-06-sculpt.jpg",
      "nourish": "/images/day-06-nourish.jpg",
      "pure": "/images/day-06-pure.jpg"
-    }
+    },
+    "drink": "/images/day-06-drink.jpg"
    },
    "ingredients": [
     {
@@ -1234,7 +1240,8 @@
      "sculpt": "/images/day-07-sculpt.jpg",
      "nourish": "/images/day-07-nourish.jpg",
      "pure": "/images/day-07-pure.jpg"
-    }
+    },
+    "drink": "/images/day-07-drink.jpg"
    },
    "ingredients": [
     {
@@ -1444,7 +1451,8 @@
      "sculpt": "/images/day-08-sculpt.jpg",
      "nourish": "/images/day-08-nourish.jpg",
      "pure": "/images/day-08-pure.jpg"
-    }
+    },
+    "drink": "/images/day-08-drink.jpg"
    },
    "ingredients": [
     {
@@ -1686,7 +1694,8 @@
      "sculpt": "/images/day-09-sculpt.jpg",
      "nourish": "/images/day-09-nourish.jpg",
      "pure": "/images/day-09-pure.jpg"
-    }
+    },
+    "drink": "/images/day-09-drink.jpg"
    },
    "ingredients": [
     {
@@ -1929,7 +1938,8 @@
      "sculpt": "/images/day-10-sculpt.jpg",
      "nourish": "/images/day-10-nourish.jpg",
      "pure": "/images/day-10-pure.jpg"
-    }
+    },
+    "drink": "/images/day-10-drink.jpg"
    },
    "ingredients": [
     {
@@ -2147,7 +2157,8 @@
      "sculpt": "/images/day-11-sculpt.jpg",
      "nourish": "/images/day-11-nourish.jpg",
      "pure": "/images/day-11-pure.jpg"
-    }
+    },
+    "drink": "/images/day-11-drink.jpg"
    },
    "ingredients": [
     {
@@ -2338,7 +2349,8 @@
      "sculpt": "/images/day-12-sculpt.jpg",
      "nourish": "/images/day-12-nourish.jpg",
      "pure": "/images/day-12-pure.jpg"
-    }
+    },
+    "drink": "/images/day-12-drink.jpg"
    },
    "ingredients": [
     {
@@ -2525,7 +2537,8 @@
      "sculpt": "/images/day-13-sculpt.jpg",
      "nourish": "/images/day-13-nourish.jpg",
      "pure": "/images/day-13-pure.jpg"
-    }
+    },
+    "drink": "/images/day-13-drink.jpg"
    },
    "ingredients": [
     {
@@ -2729,7 +2742,8 @@
      "sculpt": "/images/day-14-sculpt.jpg",
      "nourish": "/images/day-14-nourish.jpg",
      "pure": "/images/day-14-pure.jpg"
-    }
+    },
+    "drink": "/images/day-14-drink.jpg"
    },
    "ingredients": [
     {
