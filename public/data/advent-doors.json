@@ -3472,8 +3472,14 @@
     "close": "Close-up 4:5 editorial detail of Butter Pecan Ice Cream showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-18-original.jpg",
+    "close": "/images/day-18-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-18-original.jpg",
+     "sculpt": "/images/day-18-sculpt.jpg",
+     "nourish": "/images/day-18-nourish.jpg",
+     "pure": "/images/day-18-pure.jpg"
+    }
    },
    "ingredients": [
     {
@@ -3816,8 +3822,14 @@
     "close": "Close-up 4:5 editorial detail of Spiced Eggnog Tres Leches Cake showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null,
+    "hero": "/images/day-20-original.jpg",
+    "close": "/images/day-20-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-20-original.jpg",
+     "sculpt": "/images/day-20-sculpt.jpg",
+     "nourish": "/images/day-20-nourish.jpg",
+     "pure": "/images/day-20-pure.jpg"
+    },
     "drink": "/images/day-20-drink.jpg"
    },
    "ingredients": [
@@ -4065,8 +4077,15 @@
     "close": "Close-up 4:5 editorial detail of Decadent Dark Chocolate Cake showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-21-original.jpg",
+    "close": "/images/day-21-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-21-original.jpg",
+     "sculpt": "/images/day-21-sculpt.jpg",
+     "nourish": "/images/day-21-nourish.jpg",
+     "pure": "/images/day-21-pure.jpg"
+    },
+    "drink": "/images/day-21-drink.jpg"
    },
    "ingredients": [
     {
@@ -4278,8 +4297,15 @@
     "close": "Close-up 4:5 editorial detail of Velvet-Crumb Red Velvet Cake showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-22-original.jpg",
+    "close": "/images/day-22-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-22-original.jpg",
+     "sculpt": "/images/day-22-sculpt.jpg",
+     "nourish": "/images/day-22-nourish.jpg",
+     "pure": "/images/day-22-pure.jpg"
+    },
+    "drink": "/images/day-22-drink.jpg"
    },
    "ingredients": [
     {
@@ -4503,8 +4529,15 @@
     "close": "Close-up 4:5 editorial detail of Peppermint Bark Cheesecake showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-23-original.jpg",
+    "close": "/images/day-23-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-23-original.jpg",
+     "sculpt": "/images/day-23-sculpt.jpg",
+     "nourish": "/images/day-23-nourish.jpg",
+     "pure": "/images/day-23-pure.jpg"
+    },
+    "drink": "/images/day-23-drink.jpg"
    },
    "ingredients": [
     {
