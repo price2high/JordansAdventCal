@@ -3646,8 +3646,15 @@
     "close": "Close-up 4:5 editorial detail of Southern Banana Pudding showing crumb and finish beside a brass spoon on dark stone and folded tartan wool."
    },
    "photos": {
-    "hero": null,
-    "close": null
+    "hero": "/images/day-19-original.jpg",
+    "close": "/images/day-19-pure.jpg",
+    "byVariation": {
+     "classic": "/images/day-19-original.jpg",
+     "sculpt": "/images/day-19-sculpt.jpg",
+     "nourish": "/images/day-19-nourish.jpg",
+     "pure": "/images/day-19-pure.jpg"
+    },
+    "drink": "/images/day-19-drink.jpg"
    },
    "ingredients": [
     {
@@ -3810,7 +3817,8 @@
    },
    "photos": {
     "hero": null,
-    "close": null
+    "close": null,
+    "drink": "/images/day-20-drink.jpg"
    },
    "ingredients": [
     {
