@@ -2919,7 +2919,8 @@
      "sculpt": "/images/day-15-sculpt.jpg",
      "nourish": "/images/day-15-nourish.jpg",
      "pure": "/images/day-15-pure.jpg"
-    }
+    },
+    "drink": "/images/day-15-drink.jpg"
    },
    "ingredients": [
     {
@@ -3068,7 +3069,8 @@
      "sculpt": "/images/day-16-sculpt.jpg",
      "nourish": "/images/day-16-nourish.jpg",
      "pure": "/images/day-16-pure.jpg"
-    }
+    },
+    "drink": "/images/day-16-drink.jpg"
    },
    "ingredients": [
     {
@@ -5127,7 +5129,8 @@
    },
    "photos": {
     "hero": null,
-    "close": null
+    "close": null,
+    "drink": "/images/day-25-drink.jpg"
    },
    "ingredients": [
     {
