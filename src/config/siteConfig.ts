@@ -100,3 +100,32 @@ export const SITE_CONFIG = {
     card07NeverSayThis: [] as string[],
   },
 } as const;
+
+/**
+ * Body Ready, Soul Ready — The Pre-Ramadan Challenge (2027).
+ * Copy: "Landing Page Copy & Automated Welcome Emails" handoff (Dec 19, 2026).
+ * Palette: "Modern Medina," sampled from the handoff documents themselves.
+ *
+ * DATES (set by Tip, Dec 21, 2026): the 9-day countdown runs
+ * Dec 26, 2026 – Jan 3, 2027; the challenge itself starts Monday,
+ * Jan 4, 2027 (Day 1), running 33 days to Feb 5, 2027 — Ramadan begins
+ * Mon, Feb 8, 2027. To move the launch, change `startIso` + `startLabel`
+ * here — nothing else.
+ */
+export const CHALLENGE_CONFIG = {
+  eyebrow: 'House of JNB Presents',
+  name: 'Body Ready, Soul Ready',
+  tagline: 'The Pre-Ramadan Challenge',
+  hashtag: '#BodyReadySoulReady',
+  route: '/body-ready',
+  /** Day 1 — 12:01 AM Pacific, matching the site's unlock convention. */
+  startIso: '2027-01-04T00:01:00-08:00',
+  startLabel: 'Monday, January 4, 2027',
+  startShort: 'January 4, 2027',
+  durationDays: 33,
+  palette: {
+    green: '#3B4D3B',
+    terracotta: '#8C5346',
+    cream: '#F9F6F0',
+  },
+} as const;

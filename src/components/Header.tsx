@@ -34,6 +34,9 @@ export function Header({
               <a className="header-nav__link" href="#about">
                 About
               </a>
+              <a className="header-nav__link" href="#/body-ready">
+                Body Ready, Soul Ready
+              </a>
             </nav>
           )}
         </div>

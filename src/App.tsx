@@ -18,6 +18,7 @@ import {
 } from './utils/easternTime';
 import { AboutNote } from './components/AboutNote';
 import { AdventGrid } from './components/AdventGrid';
+import { ChallengePage } from './components/ChallengePage';
 import { CountdownBanner } from './components/CountdownBanner';
 import { EditorialCraft } from './components/EditorialCraft';
 import { EmailSignup } from './components/EmailSignup';
@@ -26,8 +27,14 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { RecipePage } from './components/RecipePage';
 
-function parseRouteFromHash(): { page: 'home' } | { page: 'door'; day: number } {
+function parseRouteFromHash():
+  | { page: 'home' }
+  | { page: 'door'; day: number }
+  | { page: 'challenge' } {
   const hash = window.location.hash.replace(/^#/, '');
+  if (hash === '/body-ready') {
+    return { page: 'challenge' };
+  }
   const match = hash.match(/^\/?door\/(\d{1,2})$/);
   if (match) {
     const day = Number(match[1]);
@@ -66,6 +73,8 @@ export default function App() {
   useEffect(() => {
     if (route.page === 'door') {
       document.title = `Day ${String(route.day).padStart(2, '0')} — ${SITE_CONFIG.siteName}`;
+    } else if (route.page === 'challenge') {
+      document.title = 'Body Ready, Soul Ready — The Pre-Ramadan Challenge · House of JNB';
     } else {
       document.title = `${SITE_CONFIG.siteName} — ${SITE_CONFIG.heroLine}`;
     }
@@ -131,6 +140,15 @@ export default function App() {
     window.location.hash = '';
     setRoute({ page: 'home' });
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleJoinChallenge = () => {
+    navigateHome();
+    window.setTimeout(() => {
+      document
+        .querySelector('#dispatch')
+        ?.scrollIntoView({ behavior: 'smooth' });
+    }, 80);
   };
 
   const navigateDoor = (day: number) => {
@@ -214,6 +232,8 @@ export default function App() {
             </div>
           </div>
         </main>
+      ) : route.page === 'challenge' ? (
+        <ChallengePage onJoin={handleJoinChallenge} />
       ) : route.page === 'door' ? (
         <RecipePage
           door={safeDoors.find((d) => d.day === route.day)}

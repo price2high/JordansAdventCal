@@ -1773,3 +1773,228 @@ input {
     gap: 0.45rem;
   }
 }
+
+/* ==========================================================================
+   Body Ready, Soul Ready — Modern Medina (challenge tab)
+   Palette sampled from the Dec 19, 2026 handoff documents:
+   green #3B4D3B · terracotta #8C5346 · cream #F9F6F0
+   ========================================================================== */
+.medina {
+  --medina-green: #3B4D3B;
+  --medina-terracotta: #8C5346;
+  --medina-cream: #F9F6F0;
+  --medina-ink: #2A2A26;
+  background: var(--medina-cream);
+  color: var(--medina-ink);
+  padding-bottom: 4rem;
+}
+
+.medina-hero {
+  text-align: center;
+  padding: 4.5rem 0 3rem;
+  border-bottom: 2px solid var(--medina-terracotta);
+}
+
+.medina-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--medina-terracotta);
+  margin: 0 0 1rem;
+}
+
+.medina-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.12;
+  color: var(--medina-green);
+  margin: 0 0 1.1rem;
+}
+
+.medina-title__sub {
+  display: block;
+  font-size: 0.52em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin-top: 0.5rem;
+}
+
+.medina-lede {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 56ch;
+  margin: 0 auto 2.25rem;
+}
+
+.medina-countdown {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.medina-countdown .countdown-cell {
+  background: var(--medina-green);
+  border: 1px solid var(--medina-green);
+}
+
+.medina-countdown .countdown-cell__value {
+  color: var(--medina-cream);
+}
+
+.medina-countdown .countdown-cell__unit {
+  color: rgba(249, 246, 240, 0.75);
+}
+
+.medina-caption {
+  color: var(--medina-terracotta);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.medina-begun {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--medina-green);
+  margin: 0 auto 1.5rem;
+}
+
+.medina-btn {
+  display: inline-block;
+  margin-top: 1.75rem;
+  background: var(--medina-terracotta);
+  color: var(--medina-cream);
+  border: 1px solid var(--medina-terracotta);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.medina-btn:hover {
+  background: var(--medina-green);
+  border-color: var(--medina-green);
+}
+
+.medina-micro {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #5c5c55;
+}
+
+.medina-section {
+  padding: 3rem 0 0;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.medina-section--band {
+  background: rgba(59, 77, 59, 0.06);
+  padding-bottom: 3rem;
+  margin-top: 3rem;
+}
+
+.medina-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  line-height: 1.2;
+  color: var(--medina-green);
+  margin: 0 0 1.1rem;
+}
+
+.medina-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.medina-tracks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.medina-track {
+  background: #fff;
+  border: 1px solid #e3ded2;
+  border-top: 5px solid var(--medina-green);
+  padding: 1.4rem 1.4rem 1.1rem;
+  line-height: 1.6;
+}
+
+.medina-track--loss {
+  border-top-color: var(--medina-terracotta);
+}
+
+.medina-track__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--medina-terracotta);
+  margin: 0 0 0.4rem;
+}
+
+.medina-track--gain .medina-track__label {
+  color: var(--medina-green);
+}
+
+.medina-track__title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--medina-green);
+  margin: 0 0 0.6rem;
+}
+
+.medina-track--loss .medina-track__title {
+  color: var(--medina-terracotta);
+}
+
+.medina-helper {
+  border-left: 4px solid var(--medina-terracotta);
+  background: rgba(140, 83, 70, 0.07);
+  padding: 1.1rem 1.3rem;
+  line-height: 1.65;
+}
+
+.medina-helper p {
+  margin: 0 0 0.7rem;
+}
+
+.medina-helper p:last-child {
+  margin-bottom: 0;
+}
+
+.medina-hashtag {
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--medina-green);
+  margin: 2.25rem 0 1rem;
+}
+
+.medina-disclaimer {
+  font-size: 0.8rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #5c5c55;
+  text-align: center;
+  max-width: 62ch;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .medina-tracks {
+    grid-template-columns: 1fr;
+  }
+}
