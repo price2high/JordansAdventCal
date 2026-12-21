@@ -128,8 +128,8 @@ export function ChallengePage({ onJoin }: ChallengePageProps) {
             whole-food traditional recipes (zero crash diets, zero complicated
             ingredients), structured dumbbell-and-mat workouts, and a simple
             daily <em>Soul Ready</em> reflection, you will build real metabolic
-            resilience before the first fast begins—including guided Monday and
-            Thursday practice fasts during our final ten days.
+            resilience before the first fast begins—including guided practice
+            fasts during our final ten days.
           </p>
         </div>
       </section>
@@ -157,7 +157,7 @@ export function ChallengePage({ onJoin }: ChallengePageProps) {
             <li>
               <strong>Final 10-Day Sunnah Fast Prep:</strong> Seamless
               meal-timing, electrolyte hydration, and workout adjustments for
-              Monday and Thursday fasts so Day 1 of Ramadan feels natural.
+              your practice fast days so Day 1 of Ramadan feels natural.
             </li>
           </ul>
         </div>
