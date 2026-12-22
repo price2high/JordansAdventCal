@@ -155,16 +155,6 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleJoinChallenge = () => {
-    window.location.hash = '/doors';
-    setRoute({ page: 'home' });
-    window.setTimeout(() => {
-      document
-        .querySelector('#dispatch')
-        ?.scrollIntoView({ behavior: 'smooth' });
-    }, 80);
-  };
-
   const navigateDoor = (day: number) => {
     // Ensure directly navigated unlocked doors are recorded as unwrapped
     const target = safeDoors.find((d) => d.day === day);
@@ -247,7 +237,7 @@ export default function App() {
           </div>
         </main>
       ) : route.page === 'challenge' ? (
-        <ChallengePage onJoin={handleJoinChallenge} />
+        <ChallengePage />
       ) : route.page === 'about' ? (
         <AboutPage />
       ) : route.page === 'door' ? (

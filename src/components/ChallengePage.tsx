@@ -1,9 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { CHALLENGE_CONFIG } from '../config/siteConfig';
-
-interface ChallengePageProps {
-  onJoin: () => void;
-}
+import { ChallengeSignup } from './ChallengeSignup';
 
 function useCountdown(targetMs: number) {
   const [nowMs, setNowMs] = useState(() => Date.now());
@@ -30,12 +27,18 @@ const pad = (n: number) => String(n).padStart(2, '0');
  * Copy is verbatim from the "Landing Page Copy & Automated Welcome Emails"
  * handoff (Dec 19, 2026), styled in the Sunset palette from Jordan's brand art (Dec 21, 2026).
  */
-export function ChallengePage({ onJoin }: ChallengePageProps) {
+export function ChallengePage() {
   const targetMs = useMemo(
     () => new Date(CHALLENGE_CONFIG.startIso).getTime(),
     []
   );
   const countdown = useCountdown(targetMs);
+
+  const scrollToSignup = () => {
+    document
+      .querySelector('#join')
+      ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
 
   return (
     <main className="medina">
@@ -99,7 +102,7 @@ export function ChallengePage({ onJoin }: ChallengePageProps) {
           <button
             type="button"
             className="medina-btn"
-            onClick={onJoin}
+            onClick={scrollToSignup}
           >
             Choose Your Track &amp; Join Free
           </button>
@@ -207,6 +210,7 @@ export function ChallengePage({ onJoin }: ChallengePageProps) {
               leaning out before Ramadan.
             </p>
           </div>
+          <ChallengeSignup />
           <p className="medina-hashtag">{CHALLENGE_CONFIG.hashtag}</p>
           <p className="medina-disclaimer">
             Educational &amp; Wellness Notice: The House of JNB Body Ready,

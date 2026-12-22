@@ -2042,3 +2042,120 @@ input {
     grid-template-columns: 1fr;
   }
 }
+
+/* Challenge signup form (Phase 2, Dec 22, 2026) */
+.medina-form {
+  margin: 2rem 0 0;
+  text-align: left;
+}
+
+.medina-form__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.medina-field label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--medina-terracotta);
+  margin-bottom: 0.4rem;
+}
+
+.medina-input {
+  width: 100%;
+  background: var(--medina-panel);
+  border: 1px solid rgba(199, 154, 82, 0.45);
+  color: var(--medina-ink);
+  padding: 0.75rem 0.9rem;
+}
+
+.medina-input::placeholder {
+  color: rgba(244, 238, 227, 0.45);
+}
+
+.medina-input:focus {
+  outline: 2px solid var(--medina-green);
+  outline-offset: 1px;
+}
+
+.medina-trackpick {
+  border: 0;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.medina-trackoption {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  cursor: pointer;
+  padding: 1.1rem 1.2rem;
+  line-height: 1.55;
+  border: 1px solid transparent;
+  opacity: 0.82;
+}
+
+.medina-trackoption--gain {
+  background: var(--medina-rust);
+}
+
+.medina-trackoption--loss {
+  background: var(--medina-rose);
+}
+
+.medina-trackoption input {
+  margin-top: 0.3rem;
+  accent-color: var(--medina-cream);
+  flex: none;
+}
+
+.medina-trackoption.is-selected {
+  opacity: 1;
+  border-color: var(--medina-green);
+  box-shadow: 0 0 0 2px var(--medina-green);
+}
+
+.medina-trackoption__body {
+  display: block;
+}
+
+.medina-trackoption__title {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.medina-trackoption__copy {
+  display: block;
+  font-size: 0.92rem;
+}
+
+.medina-form__submit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.medina-confirmation {
+  background: var(--medina-panel);
+  border: 1px solid var(--medina-green);
+  padding: 1.2rem 1.4rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .medina-form__fields,
+  .medina-trackpick {
+    grid-template-columns: 1fr;
+  }
+}

@@ -9,13 +9,18 @@ import { SITE_CONFIG } from '../config/siteConfig';
  * submissions POST directly there in addition to updating local session state.
  */
 
-export type SignupSource = 'home-dispatch' | 'recipe-pdf-gate';
+export type SignupSource = 'home-dispatch' | 'recipe-pdf-gate' | 'body-ready';
+
+/** Body Ready, Soul Ready challenge tracks (Phase 2, Dec 22, 2026). */
+export type ChallengeTrack = 'track_1_gain' | 'track_2_loss';
 
 export interface SubscriberRecord {
   email: string;
   firstName?: string;
   source: SignupSource;
   recipeDay?: number;
+  /** Set only by the challenge signup form; written to the sheet's Track column. */
+  track?: ChallengeTrack;
   subscribedAtIso: string;
   senderName: string;
   siteUrl: string;
@@ -52,6 +57,7 @@ export async function subscribeToMailingList(params: {
   firstName?: string;
   source: SignupSource;
   recipeDay?: number;
+  track?: ChallengeTrack;
 }): Promise<{ ok: boolean; record?: SubscriberRecord; error?: string }> {
   const normalizedEmail = params.email.trim().toLowerCase();
   if (!isValidEmail(normalizedEmail)) {
@@ -63,6 +69,7 @@ export async function subscribeToMailingList(params: {
     firstName: params.firstName?.trim() || undefined,
     source: params.source,
     recipeDay: params.recipeDay,
+    track: params.track,
     subscribedAtIso: new Date().toISOString(),
     senderName: SITE_CONFIG.senderName,
     siteUrl: SITE_CONFIG.siteUrl,
