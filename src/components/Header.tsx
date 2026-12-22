@@ -22,15 +22,19 @@ export function Header({
         <div className="header-controls">
           {!isRecipeView && (
             <nav className="header-nav" aria-label="Primary">
-              <a className="header-nav__link" href="#calendar">
-                The 25 Doors
-              </a>
-              <a className="header-nav__link" href="#dispatch">
-                Daily Dispatch
-              </a>
-              <a className="header-nav__link" href="#about">
-                About
-              </a>
+              <div className="header-nav__group">
+                <a className="header-nav__link" href="#calendar">
+                  The 25 Doors
+                </a>
+                <div className="header-nav__sub">
+                  <a className="header-nav__sublink" href="#dispatch">
+                    Daily Dispatch
+                  </a>
+                  <a className="header-nav__sublink" href="#/about">
+                    About
+                  </a>
+                </div>
+              </div>
               <a className="header-nav__link" href="#/body-ready">
                 Body Ready, Soul Ready
               </a>

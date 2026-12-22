@@ -17,6 +17,7 @@ import {
   previewDateToEpochMs,
 } from './utils/easternTime';
 import { AboutNote } from './components/AboutNote';
+import { AboutPage } from './components/AboutPage';
 import { AdventGrid } from './components/AdventGrid';
 import { ChallengePage } from './components/ChallengePage';
 import { CountdownBanner } from './components/CountdownBanner';
@@ -30,10 +31,14 @@ import { RecipePage } from './components/RecipePage';
 function parseRouteFromHash():
   | { page: 'home' }
   | { page: 'door'; day: number }
-  | { page: 'challenge' } {
+  | { page: 'challenge' }
+  | { page: 'about' } {
   const hash = window.location.hash.replace(/^#/, '');
   if (hash === '/body-ready') {
     return { page: 'challenge' };
+  }
+  if (hash === '/about') {
+    return { page: 'about' };
   }
   const match = hash.match(/^\/?door\/(\d{1,2})$/);
   if (match) {
@@ -75,6 +80,8 @@ export default function App() {
       document.title = `Day ${String(route.day).padStart(2, '0')} — ${SITE_CONFIG.siteName}`;
     } else if (route.page === 'challenge') {
       document.title = 'Body Ready, Soul Ready — The Pre-Ramadan Challenge · House of JNB';
+    } else if (route.page === 'about') {
+      document.title = 'About — House of JNB';
     } else {
       document.title = `${SITE_CONFIG.siteName} — ${SITE_CONFIG.heroLine}`;
     }
@@ -234,6 +241,8 @@ export default function App() {
         </main>
       ) : route.page === 'challenge' ? (
         <ChallengePage onJoin={handleJoinChallenge} />
+      ) : route.page === 'about' ? (
+        <AboutPage />
       ) : route.page === 'door' ? (
         <RecipePage
           door={safeDoors.find((d) => d.day === route.day)}

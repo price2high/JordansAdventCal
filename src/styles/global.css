@@ -261,6 +261,42 @@ input {
   color: var(--brass-bright);
 }
 
+/* Sub-pages nested under The 25 Doors (Tip, Dec 21, 2026) */
+.header-nav__group {
+  position: relative;
+}
+
+.header-nav__sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem 0.95rem;
+  background: #1e3327;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  white-space: nowrap;
+  z-index: 40;
+}
+
+.header-nav__group:hover .header-nav__sub,
+.header-nav__group:focus-within .header-nav__sub {
+  display: flex;
+}
+
+.header-nav__sublink {
+  font-size: 0.74rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--ivory-muted);
+  transition: color var(--transition-ease);
+}
+
+.header-nav__sublink:hover {
+  color: var(--brass-bright);
+}
+
 /* Tartan colorway switcher (§8) */
 .tartan-switcher {
   display: inline-flex;
