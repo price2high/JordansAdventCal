@@ -23,7 +23,7 @@ export function Header({
           {!isRecipeView && (
             <nav className="header-nav" aria-label="Primary">
               <div className="header-nav__group">
-                <a className="header-nav__link" href="#calendar">
+                <a className="header-nav__link" href="#/doors">
                   The 25 Doors
                 </a>
                 <div className="header-nav__sub">

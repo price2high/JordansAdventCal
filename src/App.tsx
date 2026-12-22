@@ -34,11 +34,16 @@ function parseRouteFromHash():
   | { page: 'challenge' }
   | { page: 'about' } {
   const hash = window.location.hash.replace(/^#/, '');
-  if (hash === '/body-ready') {
+  // Landing route is the Body Ready, Soul Ready challenge page (Tip, Dec 21, 2026):
+  // the bare site address opens there; the 25 Doors home lives at #/doors.
+  if (hash === '/body-ready' || hash === '' || hash === '/') {
     return { page: 'challenge' };
   }
   if (hash === '/about') {
     return { page: 'about' };
+  }
+  if (hash === '/doors') {
+    return { page: 'home' };
   }
   const match = hash.match(/^\/?door\/(\d{1,2})$/);
   if (match) {
@@ -143,14 +148,16 @@ export default function App() {
     [rawDoors, effectiveNowMs]
   );
 
+  // "Home" is the landing page — Body Ready, Soul Ready (Tip, Dec 21, 2026).
   const navigateHome = () => {
-    window.location.hash = '';
-    setRoute({ page: 'home' });
+    window.location.hash = '/body-ready';
+    setRoute({ page: 'challenge' });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleJoinChallenge = () => {
-    navigateHome();
+    window.location.hash = '/doors';
+    setRoute({ page: 'home' });
     window.setTimeout(() => {
       document
         .querySelector('#dispatch')
