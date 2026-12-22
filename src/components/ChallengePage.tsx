@@ -28,7 +28,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 /**
  * Body Ready, Soul Ready — challenge landing / countdown tab.
  * Copy is verbatim from the "Landing Page Copy & Automated Welcome Emails"
- * handoff (Dec 19, 2026), styled in the brief's Modern Medina palette.
+ * handoff (Dec 19, 2026), styled in the Sunset palette from Jordan's brand art (Dec 21, 2026).
  */
 export function ChallengePage({ onJoin }: ChallengePageProps) {
   const targetMs = useMemo(

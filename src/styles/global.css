@@ -1811,15 +1811,20 @@ input {
 }
 
 /* ==========================================================================
-   Body Ready, Soul Ready — Modern Medina (challenge tab)
-   Palette sampled from the Dec 19, 2026 handoff documents:
-   green #3B4D3B · terracotta #8C5346 · cream #F9F6F0
+   Body Ready, Soul Ready — Sunset palette (challenge tab)
+   Sampled Dec 21, 2026 from Jordan's brand art (cover + track cards):
+   warm black #1D1B1C · gold #C79A52 · ivory #F4EEE3
+   Track 1 rust #C5573B · Track 2 rose #B96775
+   (Supersedes the Modern Medina palette sampled from the handoff PDFs.)
    ========================================================================== */
 .medina {
-  --medina-green: #3B4D3B;
-  --medina-terracotta: #8C5346;
-  --medina-cream: #F9F6F0;
-  --medina-ink: #2A2A26;
+  --medina-green: #C79A52;
+  --medina-terracotta: #C79A52;
+  --medina-cream: #1D1B1C;
+  --medina-ink: #F4EEE3;
+  --medina-rust: #C5573B;
+  --medina-rose: #B96775;
+  --medina-panel: #26211E;
   background: var(--medina-cream);
   color: var(--medina-ink);
   padding-bottom: 4rem;
@@ -1828,7 +1833,7 @@ input {
 .medina-hero {
   text-align: center;
   padding: 4.5rem 0 3rem;
-  border-bottom: 2px solid var(--medina-terracotta);
+  border-bottom: 2px solid var(--medina-green);
 }
 
 .medina-eyebrow {
@@ -1870,7 +1875,7 @@ input {
 }
 
 .medina-countdown .countdown-cell {
-  background: var(--medina-green);
+  background: var(--medina-panel);
   border: 1px solid var(--medina-green);
 }
 
@@ -1879,7 +1884,7 @@ input {
 }
 
 .medina-countdown .countdown-cell__unit {
-  color: rgba(249, 246, 240, 0.75);
+  color: rgba(244, 238, 227, 0.7);
 }
 
 .medina-caption {
@@ -1900,9 +1905,9 @@ input {
 .medina-btn {
   display: inline-block;
   margin-top: 1.75rem;
-  background: var(--medina-terracotta);
-  color: var(--medina-cream);
-  border: 1px solid var(--medina-terracotta);
+  background: var(--medina-green);
+  color: #1D1B1C;
+  border: 1px solid var(--medina-green);
   font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 600;
@@ -1913,15 +1918,15 @@ input {
 }
 
 .medina-btn:hover {
-  background: var(--medina-green);
-  border-color: var(--medina-green);
+  background: var(--medina-ink);
+  border-color: var(--medina-ink);
 }
 
 .medina-micro {
   margin-top: 1rem;
   font-size: 0.85rem;
   font-style: italic;
-  color: #5c5c55;
+  color: rgba(244, 238, 227, 0.62);
 }
 
 .medina-section {
@@ -1931,7 +1936,7 @@ input {
 }
 
 .medina-section--band {
-  background: rgba(59, 77, 59, 0.06);
+  background: rgba(199, 154, 82, 0.07);
   padding-bottom: 3rem;
   margin-top: 3rem;
 }
@@ -1960,15 +1965,18 @@ input {
 }
 
 .medina-track {
-  background: #fff;
-  border: 1px solid #e3ded2;
+  background: var(--medina-rust);
+  border: 1px solid var(--medina-rust);
   border-top: 5px solid var(--medina-green);
+  color: var(--medina-ink);
   padding: 1.4rem 1.4rem 1.1rem;
   line-height: 1.6;
 }
 
 .medina-track--loss {
-  border-top-color: var(--medina-terracotta);
+  background: var(--medina-rose);
+  border-color: var(--medina-rose);
+  border-top-color: var(--medina-green);
 }
 
 .medina-track__label {
@@ -1976,12 +1984,12 @@ input {
   font-weight: 700;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--medina-terracotta);
+  color: var(--medina-ink);
   margin: 0 0 0.4rem;
 }
 
 .medina-track--gain .medina-track__label {
-  color: var(--medina-green);
+  color: var(--medina-ink);
 }
 
 .medina-track__title {
@@ -1993,12 +2001,12 @@ input {
 }
 
 .medina-track--loss .medina-track__title {
-  color: var(--medina-terracotta);
+  color: var(--medina-ink);
 }
 
 .medina-helper {
-  border-left: 4px solid var(--medina-terracotta);
-  background: rgba(140, 83, 70, 0.07);
+  border-left: 4px solid var(--medina-green);
+  background: rgba(199, 154, 82, 0.08);
   padding: 1.1rem 1.3rem;
   line-height: 1.65;
 }
@@ -2023,7 +2031,7 @@ input {
   font-size: 0.8rem;
   font-style: italic;
   line-height: 1.6;
-  color: #5c5c55;
+  color: rgba(244, 238, 227, 0.6);
   text-align: center;
   max-width: 62ch;
   margin: 0 auto;

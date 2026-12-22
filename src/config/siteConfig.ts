@@ -124,8 +124,10 @@ export const CHALLENGE_CONFIG = {
   startShort: 'January 4, 2027',
   durationDays: 33,
   palette: {
-    green: '#3B4D3B',
-    terracotta: '#8C5346',
-    cream: '#F9F6F0',
+    black: '#1D1B1C',
+    gold: '#C79A52',
+    ivory: '#F4EEE3',
+    rust: '#C5573B',
+    rose: '#B96775',
   },
 } as const;
