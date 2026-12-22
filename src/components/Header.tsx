@@ -1,5 +1,3 @@
-import { SITE_CONFIG } from '../config/siteConfig';
-
 interface HeaderProps {
   onGoHome: () => void;
   isRecipeView: boolean;
@@ -16,10 +14,9 @@ export function Header({
           type="button"
           className="brand-lockup"
           onClick={onGoHome}
-          aria-label={`${SITE_CONFIG.siteName} — return to home`}
+          aria-label="House of JNB — return to home"
         >
-          <span className="brand-lockup__name">{SITE_CONFIG.siteName}</span>
-          <span className="brand-lockup__sub">December 1–25, {SITE_CONFIG.seasonYear}</span>
+          <span className="brand-lockup__name">House of JNB</span>
         </button>
 
         <div className="header-controls">
