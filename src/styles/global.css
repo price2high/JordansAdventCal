@@ -1813,8 +1813,8 @@ input {
 /* ==========================================================================
    Body Ready, Soul Ready — Sunset palette (challenge tab)
    Sampled Dec 21, 2026 from Jordan's brand art (cover + track cards):
-   warm black #1D1B1C · gold #C79A52 · ivory #FAF6F1
-   Track 1 rust #C5573B · Track 2 rose #B96775
+*Warmblack#1F1C1E·gold#D4A24C·ivory#FAF6F1
+Track 1 rust #C45B3E · Track 2 rose #B86B77
    (Supersedes the Modern Medina palette sampled from the handoff PDFs.)
    ========================================================================== */
 .medina {
@@ -2005,8 +2005,8 @@ background:rgba(212,162,76,0.07);
 
 .medina-helper {
   border-left: 4px solid var(--medina-green);
-  background: rgba(199, 154, 82, 0.08);
-  padding: 1.1rem 1.3rem;
+background:rgba(212,162,76,0.08);
+   padding: 1.1rem 1.3rem;
   line-height: 1.65;
 }
 
