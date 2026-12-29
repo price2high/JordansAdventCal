@@ -1813,18 +1813,18 @@ input {
 /* ==========================================================================
    Body Ready, Soul Ready — Sunset palette (challenge tab)
    Sampled Dec 21, 2026 from Jordan's brand art (cover + track cards):
-   warm black #1D1B1C · gold #C79A52 · ivory #F4EEE3
+   warm black #1D1B1C · gold #C79A52 · ivory #FAF6F1
    Track 1 rust #C5573B · Track 2 rose #B96775
    (Supersedes the Modern Medina palette sampled from the handoff PDFs.)
    ========================================================================== */
 .medina {
-  --medina-green: #C79A52;
-  --medina-terracotta: #C79A52;
-  --medina-cream: #1D1B1C;
-  --medina-ink: #F4EEE3;
-  --medina-rust: #C5573B;
-  --medina-rose: #B96775;
-  --medina-panel: #26211E;
+  --medina-green: #D4A24C;
+  --medina-terracotta: #D4A24C;
+  --medina-cream: #1F1C1E;
+  --medina-ink: #FAF6F1;
+  --medina-rust: #C45B3E;
+  --medina-rose: #B86B77;
+  --medina-panel: #282327;
   background: var(--medina-cream);
   color: var(--medina-ink);
   padding-bottom: 4rem;
@@ -1884,8 +1884,7 @@ input {
 }
 
 .medina-countdown .countdown-cell__unit {
-  color: rgba(244, 238, 227, 0.7);
-}
+              color:rgba(250,246,241,0.7);
 
 .medina-caption {
   color: var(--medina-terracotta);
@@ -1906,7 +1905,7 @@ input {
   display: inline-block;
   margin-top: 1.75rem;
   background: var(--medina-green);
-  color: #1D1B1C;
+  color: #1F1C1E;
   border: 1px solid var(--medina-green);
   font-family: var(--font-body);
   font-size: 0.95rem;
@@ -1926,7 +1925,7 @@ input {
   margin-top: 1rem;
   font-size: 0.85rem;
   font-style: italic;
-  color: rgba(244, 238, 227, 0.62);
+color:rgba(250,246,241,0.62);
 }
 
 .medina-section {
@@ -1936,8 +1935,8 @@ input {
 }
 
 .medina-section--band {
-  background: rgba(199, 154, 82, 0.07);
-  padding-bottom: 3rem;
+background:rgba(212,162,76,0.07);
+   padding-bottom: 3rem;
   margin-top: 3rem;
 }
 
@@ -2031,8 +2030,8 @@ input {
   font-size: 0.8rem;
   font-style: italic;
   line-height: 1.6;
-  color: rgba(244, 238, 227, 0.6);
-  text-align: center;
+color:rgba(250,246,241,0.6);
+   text-align: center;
   max-width: 62ch;
   margin: 0 auto;
 }
@@ -2069,14 +2068,13 @@ input {
 .medina-input {
   width: 100%;
   background: var(--medina-panel);
-  border: 1px solid rgba(199, 154, 82, 0.45);
+  border: 1px solid rgba(212, 162, 76, 0.45)
   color: var(--medina-ink);
   padding: 0.75rem 0.9rem;
 }
 
 .medina-input::placeholder {
-  color: rgba(244, 238, 227, 0.45);
-}
+color:rgba(250,246,241,0.45);}
 
 .medina-input:focus {
   outline: 2px solid var(--medina-green);
@@ -2156,6 +2154,60 @@ input {
 @media (max-width: 640px) {
   .medina-form__fields,
   .medina-trackpick {
+    grid-template-columns: 1fr;
+  }
+}
+.medina {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.medina h1,
+.medina h2,
+.medina h3,
+.medina .medina-title,
+.medina .medina-heading {
+  font-family: 'Playfair Display', serif;
+}
+
+.medina-hero__art {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(212,162,76,.45);
+}
+
+.medina-trackart {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.5rem;
+  border: 1px solid rgba(212,162,76,.45);
+}
+
+.medina-recipes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.medina-recipes figure {
+  margin: 0;
+}
+
+.medina-recipes img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(212,162,76,.45);
+}
+
+.medina-recipes figcaption {
+  text-align: center;
+  margin-top: .5rem;
+}
+
+@media (max-width: 640px) {
+  .medina-recipes {
     grid-template-columns: 1fr;
   }
 }
