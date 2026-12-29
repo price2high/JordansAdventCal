@@ -1,37 +1,42 @@
-// Challenge page — House of JNB
-// Copy blocks are content, not logic. Do not use them as a source for
-// behaviour; see `ChallengeSignup` and `CHALLENGE_CONFIG` for behaviour.
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { CHALLENGE_CONFIG } from '../config/siteConfig';
 import { ChallengeSignup } from './ChallengeSignup';
 
+function useCountdown(targetMs: number) {
+  const [nowMs, setNowMs] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = window.setInterval(() => setNowMs(Date.now()), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+  return useMemo(() => {
+    const diff = Math.max(0, targetMs - nowMs);
+    return {
+      started: diff <= 0,
+      days: Math.floor(diff / 86_400_000),
+      hours: Math.floor(diff / 3_600_000) % 24,
+      minutes: Math.floor(diff / 60_000) % 60,
+      seconds: Math.floor(diff / 1_000) % 60,
+    };
+  }, [nowMs, targetMs]);
+}
+
 const pad = (n: number) => String(n).padStart(2, '0');
 
+/**
+ * Body Ready, Soul Ready — challenge landing / countdown tab.
+ * Copy is verbatim from the "Landing Page Copy & Automated Welcome Emails" handoff (Dec 19, 2026), styled in the Sunset palette from Jordan's brand art (Dec 21, 2026).
+ */
 export function ChallengePage() {
-  const targetMs = useMemo(() => new Date(CHALLENGE_CONFIG.startIso).getTime(), []);
-  const [nowMs, setNowMs] = useState(() => Date.now());
-  const remaining = Math.max(0, targetMs - nowMs);
-  const countdown = {
-    days: Math.floor(remaining / 86_400_000),
-    hours: Math.floor(remaining / 3_600_000) % 24,
-    minutes: Math.floor(remaining / 60_000) % 60,
-    seconds: Math.floor(remaining / 1_000) % 60,
-  };
+  const targetMs = useMemo(
+    () => new Date(CHALLENGE_CONFIG.startIso).getTime(),
+    [],
+  );
+  const countdown = useCountdown(targetMs);
 
-  const scrollToSignup = (track: 'one' | 'two' | 'both') => {
-    const el = document.getElementById('challenge-signup');
-    if (!el) return;
-    const select = el.querySelector<HTMLSelectElement>('select');
-    if (select) {
-      select.value = track;
-      select.dispatchEvent(new Event('change', { bubbles: true }));
-      select.dispatchEvent(new Event('input', { bubbles: true }));
-    }
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.setTimeout(() => {
-      const email = el.querySelector<HTMLInputElement>('input[type="email"]');
-      if (email) email.focus({ preventScroll: true });
-    }, 600);
+  const scrollToSignup = () => {
+    document
+      .querySelector('#join')
+      ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
 
   return (
@@ -39,64 +44,84 @@ export function ChallengePage() {
       <section className="medina-hero">
         <div className="container container--narrow">
           <img className="medina-hero__art" src="/images/moody-desert-dusk/hero-body-ready-soul-ready.jpg" alt="Body Ready, Soul Ready — 33-Day Pre-Ramadan Challenge" />
-          <p className="medina-eyebrow">House of JNB · {CHALLENGE_CONFIG.monthLabel}</p>
+          <p className="medina-eyebrow">{CHALLENGE_CONFIG.eyebrow}</p>
           <h1 className="medina-title">
-            Body Ready,<br />
-            Soul Ready
+            Body Ready, Soul Ready:{' '}
+            <span className="medina-title__sub">The Pre-Ramadan Challenge</span>
           </h1>
-          <p className="medina-subhead">A 33-day pre-Ramadan challenge for women who are ready to feel good in their bodies and grounded in their faith — before the month begins.</p>
-          <p className="medina-dates">
-            {CHALLENGE_CONFIG.dateRange}
+          <p className="medina-lede">
+            Thirty-three days of clean, whole-food nutrition, intentional movement, and daily spiritual grounding—tailored to your body so you enter Ramadan strong, nourished, and energized.
           </p>
-          <div className="medina-countdown" aria-label="Countdown to the challenge start">
-            <div>
-              <span>{pad(countdown.days)}</span>
-              <small>days</small>
-            </div>
-            <div>
-              <span>{pad(countdown.hours)}</span>
-              <small>hours</small>
-            </div>
-            <div>
-              <span>{pad(countdown.minutes)}</span>
-              <small>minutes</small>
-            </div>
-            <div>
-              <span>{pad(countdown.seconds)}</span>
-              <small>seconds</small>
-            </div>
-          </div>
-          <p className="medina-countdown-note">Until the challenge begins</p>
-          <div className="medina-cta-row">
-            <button type="button" className="medina-button" onClick={() => scrollToSignup('both')}>
-              Join the Challenge
-            </button>
-            <a className="medina-button medina-button--ghost" href="#tracks">Choose Your Track</a>
-          </div>
+          {countdown.started ? (
+            <p className="medina-begun">
+              The challenge has begun — join now and start receiving your morning email.
+            </p>
+          ) : (
+            <>
+              <div
+                className="countdown-grid"
+                role="timer"
+                aria-live="off"
+                aria-label="Countdown to Day 1"
+              >
+                <div className="countdown-cell">
+                  <span className="countdown-cell__value">{pad(countdown.days)}</span>
+                  <span className="countdown-cell__unit">Days</span>
+                </div>
+                <div className="countdown-cell">
+                  <span className="countdown-cell__value">{pad(countdown.hours)}</span>
+                  <span className="countdown-cell__unit">Hours</span>
+                </div>
+                <div className="countdown-cell">
+                  <span className="countdown-cell__value">{pad(countdown.minutes)}</span>
+                  <span className="countdown-cell__unit">Minutes</span>
+                </div>
+                <div className="countdown-cell">
+                  <span className="countdown-cell__value">{pad(countdown.seconds)}</span>
+                  <span className="countdown-cell__unit">Seconds</span>
+                </div>
+              </div>
+              <p className="countdown-caption">Until Day 1 · {CHALLENGE_CONFIG.startLabel}</p>
+            </>
+          )}
+          <button type="button" className="medina-btn" onClick={scrollToSignup}>
+            Choose Your Track &amp; Join Free
+          </button>
+          <p className="medina-micro">
+            Challenge begins {CHALLENGE_CONFIG.startShort}. Free daily emails delivered every morning.
+          </p>
         </div>
       </section>
-
+      <section className="medina-section medina-section--why">
+        <div className="container container--narrow">
+          <h2 className="medina-heading">Ramadan shouldn&apos;t feel like a shock to your system.</h2>
+          <p>
+            Most people wait until the night before Ramadan to think about how they&apos;ll fuel their bodies. Then the sudden switch to fasting and a short eating window leads to unintended weight loss or gain, crashing energy, late-night grazing and blood-sugar rollercoasters—and for many, unwanted weight gain.
+          </p>
+          <p>
+            <strong>Body Ready, Soul Ready is a 33-day, nutritionist-designed runway to Ramadan.</strong> You&apos;ll fuel with whole-food traditional recipes (no banned ingredients), structured dumbed-down fasting practice, and daily <em>Soul Ready</em> reminders—so you will build real metabolic resilience before the first fast begins—including guided practice fasts so your body knows exactly what to expect.
+          </p>
+        </div>
+      </section>
       <section className="medina-section medina-section--band">
         <div className="container container--narrow">
           <h2 className="medina-heading">What You Receive Every Morning</h2>
-          <p className="medina-lede">Every morning for 33 days, you receive one short email. Inside it: one movement moment, one recipe or nutrition note, one reflection or prayer prompt, and a short du'a or grounding practice. Everything is designed for a real schedule — busy mornings, work, family, and Ramadan prep.</p>
-          <div className="medina-grid">
-            <div>
-              <h3>Movement</h3>
-              <p>A short, gentle daily practice you can do at home, without equipment. Built for consistency, not intensity.</p>
-            </div>
-            <div>
-              <h3>Nourishment</h3>
-              <p>Simple recipes, prep-ahead ideas, and protein-first guidance so you feel steady and energised — not restricted.</p>
-            </div>
-            <div>
-              <h3>Reflection</h3>
-              <p>A short prompt, verse, or du'a to return to. The goal is a calmer, more connected start to the day.</p>
-            </div>
-          </div>
+          <ul className="medina-list">
+            <li>
+              <strong>Daily Soul Ready Reminder:</strong> one verse, intention, and du&apos;a to ground your morning—so your heart arrives before your plate does.
+            </li>
+            <li>
+              <strong>Clean, Whole-Food Meal Prep:</strong> exact traditional recipes, simple ingredients, and prep-ahead guidance (no fasting from fun allowed—just smarter eating).
+            </li>
+            <li>
+              <strong>Dual-Track Workout Regimen:</strong> strength-based training and mobility work calibrated to your chosen track and current frame.
+            </li>
+            <li>
+              <strong>Final 10-Day Sunnah Fast Prep:</strong> optional Monday and Thursday fast practice in the last ten days—so the first fast of Ramadan feels familiar, not foreign.
+            </li>
+          </ul>
         </div>
       </section>
-
       <section className="medina-section">
         <div className="container container--narrow">
           <h2 className="medina-heading">From the Recipe Book</h2>
@@ -120,114 +145,44 @@ export function ChallengePage() {
           </div>
         </div>
       </section>
-
       <section className="medina-section">
         <div className="container container--narrow">
           <h2 className="medina-heading">Select Your Track to Get Started</h2>
           <img className="medina-trackart" src="/images/moody-desert-dusk/choose-your-track.jpg" alt="Choose your track — Track 1 vs Track 2" />
           <div className="medina-tracks">
-            <article className="medina-track medina-track--one">
-              <p className="medina-track-label">Track 1</p>
-              <h3>The Body Track</h3>
-              <p className="medina-track-desc">Movement, protein-first meals, and energy-building habits. For the woman who wants to feel strong, steady, and well in her body.</p>
-              <ul>
-                <li>Daily movement prompt</li>
-                <li>Protein-first recipes &amp; prep notes</li>
-                <li>Energy and sleep rhythm</li>
-              </ul>
-              <p className="medina-price">$47 <span>one-time</span></p>
-              <button type="button" className="medina-button medina-button--small" onClick={() => scrollToSignup('one')}>
-                Join Track 1
-              </button>
+            <article className="medina-track medina-track--gain">
+              <p className="medina-track__label">Track 1</p>
+              <h3 className="medina-track__title">Healthy Weight Gain</h3>
+              <p>
+                For those who tend to lose weight or muscle during Ramadan, or who have a leaner frame and want to build healthy lean mass before the fasts begin.
+              </p>
             </article>
-            <article className="medina-track medina-track--two">
-              <p className="medina-track-label">Track 2</p>
-              <h3>The Soul Track</h3>
-              <p className="medina-track-desc">Daily Qur'an, prayer, and reflection prompts — with the same gentle structure. For the woman who wants her heart ready too.</p>
-              <ul>
-                <li>Daily Qur'an &amp; reflection prompt</li>
-                <li>Prayer and du'a practice</li>
-                <li>Gentle spiritual rhythm</li>
-              </ul>
-              <p className="medina-price">$47 <span>one-time</span></p>
-              <button type="button" className="medina-button medina-button--small" onClick={() => scrollToSignup('two')}>
-                Join Track 2
-              </button>
+            <article className="medina-track medina-track--loss">
+              <p className="medina-track__label">Track 2</p>
+              <h3 className="medina-track__title">Healthy Weight Loss</h3>
+              <p>
+                For those who tend to gain weight or feel sluggish during Ramadan, or who want to use the fasting month to build healthy momentum and lose a few pounds the right way.
+              </p>
             </article>
           </div>
-          <p className="medina-note">Both tracks are included in the full challenge for $77.</p>
         </div>
       </section>
-
-      <section className="medina-section medina-section--calendar">
-        <div className="container container--narrow">
-          <h2 className="medina-heading">{CHALLENGE_CONFIG.calendarTitle}</h2>
-          <p className="medina-lede">The challenge begins on {CHALLENGE_CONFIG.startLabel} and closes on {CHALLENGE_CONFIG.endLabel}. Each square is one day of the challenge.</p>
-          <div className="medina-calendar" aria-label={`${CHALLENGE_CONFIG.calendarTitle} calendar`}>
-            {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((d) => (
-              <div key={d} className="medina-calendar-head">{d}</div>
-            ))}
-            {CHALLENGE_CONFIG.calendarDays.map((day, i) => (
-              <div key={i} className={day === null ? 'medina-day medina-day--empty' : 'medina-day'}>
-                {day !== null && <span>{day}</span>}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="medina-section medina-section--why">
-        <div className="container container--narrow">
-          <h2 className="medina-heading">Why It Works</h2>
-          <p className="medina-lede">This is not a reset, a detox, or a 30-day overhaul. It's a promise you can keep: one small daily action, repeated until it becomes a rhythm. By the time Ramadan begins, you will not be starting from zero.</p>
-          <div className="medina-grid">
-            <div>
-              <h3>Small by design</h3>
-              <p>Each day asks for a few focused minutes. The practices fit around work, family, and prayer — not the other way around.</p>
-            </div>
-            <div>
-              <h3>Built for real life</h3>
-              <p>Recipes use familiar ingredients and simple steps. Movement is gentle and equipment-free. Reflection is short and honest.</p>
-            </div>
-            <div>
-              <h3>A rhythm, not a rush</h3>
-              <p>Thirty-three days is long enough to build a habit and short enough to stay with it. The goal is steadiness before Ramadan.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="medina-section medina-section--faq">
-        <div className="container container--narrow">
-          <h2 className="medina-heading">Questions, Answered</h2>
-          <div className="medina-faq">
-            <div>
-              <h3>When does it start?</h3>
-              <p>The challenge begins on {CHALLENGE_CONFIG.startLabel} and runs through {CHALLENGE_CONFIG.endLabel}.</p>
-            </div>
-            <div>
-              <h3>How much time does it take each day?</h3>
-              <p>A few focused minutes. Each morning email takes about five minutes to read, and the practices are designed to fit a busy day.</p>
-            </div>
-            <div>
-              <h3>Can I choose one track or both?</h3>
-              <p>Yes. Each track is $47, or join both for $77. Both tracks share the same daily email and calendar.</p>
-            </div>
-            <div>
-              <h3>What if I miss a day?</h3>
-              <p>Just pick up the next morning. The challenge is a rhythm, not a streak — missing a day does not mean starting over.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="medina-section medina-section--join" id="challenge-signup">
-        <div className="container container--narrow">
-          <h2 className="medina-heading">Join the Challenge</h2>
-          <p className="medina-lede">Choose your track below and enter your email to reserve your place. You'll receive your welcome email and your first morning email on {CHALLENGE_CONFIG.startLabel}.</p>
-          <ChallengeSignup />
-        </div>
-      </section>
+      <div className="medina-helper">
+        <p>
+          <strong>Leaner frame, smaller appetite, or already underweight?</strong> Choose Track 1 — you&apos;ll get a protein-forward, calorie-sufficient plan designed to protect muscle and healthy weight during fasting.
+        </p>
+        <p>
+          <strong>Broader frame, bigger appetite, or carrying a few extra pounds?</strong> Choose Track 2 — you&apos;ll get a fiber-forward, portion-aware plan designed to steady energy and support healthy fat loss.
+        </p>
+        <p>
+          <strong>Athletic build or already training?</strong> Either track works — choose based on your fasting goal, then follow the strength-based workout guidance for your frame.
+        </p>
+      </div>
+      <ChallengeSignup />
+      <p className="medina-hashtag">{CHALLENGE_CONFIG.hashtag}</p>
+      <p className="medina-disclaimer">
+        <strong>Educational &amp; Wellness Notice:</strong> Body Ready, Soul Ready is a wellness and education program, not medical advice. If you are pregnant, breastfeeding, managing a medical condition, or taking medication, please consult your healthcare provider before changing your diet or exercise routine. If you have an eating disorder or a history of one, please seek support from a qualified professional and choose the approach that best supports your recovery.
+      </p>
     </main>
   );
 }
